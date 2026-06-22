@@ -11,18 +11,16 @@
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-        stack<int>st;
-        ListNode* temp = head;
-        while(temp!=NULL){
-            st.push(temp->val);
-            temp=temp->next;
+        if(head==NULL||head->next==NULL)return head;
+        ListNode* curr=head;
+        ListNode* before=NULL;
+        while(curr!=NULL){
+            ListNode* after=curr->next;
+            curr->next=before;
+            before=curr;
+            curr = after;
         }
-        temp=head;
-        while(temp!=NULL){
-            temp->val = st.top();
-            st.pop();
-            temp=temp->next;
-        }
+        head=before;
         return head;
     }
 };
