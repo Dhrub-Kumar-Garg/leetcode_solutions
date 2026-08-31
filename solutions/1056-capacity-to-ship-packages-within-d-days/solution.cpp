@@ -21,7 +21,7 @@ public:
         int ans = end;
         while(start<=end){
             int mid=start+(end-start)/2;
-            // int total=calc(mid,weights,days);
+        
             if(calc(mid,weights,days)){
                 ans=mid;
                 end=mid-1;
