@@ -10,8 +10,8 @@ class Solution {
 public:
     bool hasCycle(ListNode *head) {
         if(head==nullptr||head->next==NULL ) return false;
-        ListNode * slow = head;
-        ListNode * fast = head;
+        ListNode *slow = head;
+        ListNode *fast = head;
         while(fast!=NULL && fast->next !=NULL){
             slow = slow->next;
             fast = fast->next->next;
