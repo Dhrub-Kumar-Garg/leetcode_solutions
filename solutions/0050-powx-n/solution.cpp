@@ -1,21 +1,16 @@
 class Solution {
 public:
     double myPow(double x, int n) {
-        long long power = n;
+        long long p=n;
         if(n<0){
-            x = 1.0/x;
-            power = -power;
+            return 1.0/help(x,-p);
         }
-        return dhruv(x,power);
+        return help(x,p);
     }
-    double dhruv(double x,long long n){
-        if(n==0) return 1.0;
-        if(n%2==0){
-
-            return dhruv(x*x,n/2);
-        }
-        else{
-            return x*dhruv(x,n-1);
-        }
+    double help(double x,long long n){
+        if(n==0)return 1;
+        if(n==1)return x;
+        if(n%2==0) return help(x*x,n/2);
+        return x*help(x,(n-1));
     }
 };
