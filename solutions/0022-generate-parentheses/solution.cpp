@@ -1,22 +1,25 @@
 class Solution {
 public:
     vector<string> generateParenthesis(int n) {
-        vector<string> res;
-        fun("", 0, 0, n, res);
-        return res;
-        
+        vector<string>ans;
+        solve("",0,0,n,ans);
+        return ans;
     }
 
-    void fun(string curr,int open,int close,int n,vector<string>&res){
+    void solve(string curr,int open,int close,int n,vector<string>&ans){
+
+
+        //base
         if(curr.size()==2*n){
-            res.push_back(curr);
+            ans.push_back(curr);
             return;
         }
+
         if(open<n){
-            fun(curr+'(',open+1,close,n,res);
+            solve(curr+'(',open+1,close,n,ans);
         }
         if(close<open){
-            fun(curr+')',open,close+1,n,res);
+            solve(curr+')',open,close+1,n,ans);
         }
     }
 };
