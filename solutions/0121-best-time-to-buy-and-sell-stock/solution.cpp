@@ -1,18 +1,14 @@
 class Solution {
 public:
     int maxProfit(vector<int>& prices) {
-        int max_profit = 0;
-        int min_buy = INT_MAX;
-        
-        for (int price : prices) {
-            if (price < min_buy) {
-                min_buy = price;
-            } else if (price - min_buy > max_profit) {
-                max_profit = price - min_buy;
+        int maxiPro=0;
+        int minibuy=INT_MAX;
+        for(int x:prices){
+            if(minibuy>x){
+                minibuy=x;
             }
+            if(x-minibuy>maxiPro) maxiPro = x-minibuy;
         }
-        
-        return max_profit;
-
-    }   
+        return maxiPro;
+    }
 };
