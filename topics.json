@@ -1,0 +1,1715 @@
+{
+  "two-sum": {
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  "add-two-numbers": {
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Math",
+      "Recursion"
+    ]
+  },
+  "longest-substring-without-repeating-characters": {
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ]
+  },
+  "reverse-integer": {
+    "title": "Reverse Integer",
+    "difficulty": "Medium",
+    "tags": [
+      "Math"
+    ]
+  },
+  "string-to-integer-atoi": {
+    "title": "String to Integer (atoi)",
+    "difficulty": "Medium",
+    "tags": [
+      "String"
+    ]
+  },
+  "palindrome-number": {
+    "title": "Palindrome Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ]
+  },
+  "container-with-most-water": {
+    "title": "Container With Most Water",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Greedy"
+    ]
+  },
+  "roman-to-integer": {
+    "title": "Roman to Integer",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "Math",
+      "String"
+    ]
+  },
+  "longest-common-prefix": {
+    "title": "Longest Common Prefix",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "String",
+      "Trie"
+    ]
+  },
+  "letter-combinations-of-a-phone-number": {
+    "title": "Letter Combinations of a Phone Number",
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Backtracking"
+    ]
+  },
+  "remove-nth-node-from-end-of-list": {
+    "title": "Remove Nth Node From End of List",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  "valid-parentheses": {
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "tags": [
+      "String",
+      "Stack",
+      "Bracket Sequences"
+    ]
+  },
+  "generate-parentheses": {
+    "title": "Generate Parentheses",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Dynamic Programming",
+      "Backtracking",
+      "Bracket Sequences"
+    ]
+  },
+  "remove-duplicates-from-sorted-array": {
+    "title": "Remove Duplicates from Sorted Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers"
+    ]
+  },
+  "remove-element": {
+    "title": "Remove Element",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers"
+    ]
+  },
+  "next-permutation": {
+    "title": "Next Permutation",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers"
+    ]
+  },
+  "search-in-rotated-sorted-array": {
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "find-first-and-last-position-of-element-in-sorted-array": {
+    "title": "Find First and Last Position of Element in Sorted Array",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "search-insert-position": {
+    "title": "Search Insert Position",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "combination-sum": {
+    "title": "Combination Sum",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Backtracking"
+    ]
+  },
+  "combination-sum-ii": {
+    "title": "Combination Sum II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Backtracking"
+    ]
+  },
+  "trapping-rain-water": {
+    "title": "Trapping Rain Water",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Dynamic Programming",
+      "Stack",
+      "Monotonic Stack"
+    ]
+  },
+  "rotate-image": {
+    "title": "Rotate Image",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Math",
+      "Matrix"
+    ]
+  },
+  "group-anagrams": {
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Sorting"
+    ]
+  },
+  "powx-n": {
+    "title": "Pow(x, n)",
+    "difficulty": "Medium",
+    "tags": [
+      "Math",
+      "Recursion"
+    ]
+  },
+  "maximum-subarray": {
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Divide and Conquer",
+      "Dynamic Programming"
+    ]
+  },
+  "spiral-matrix": {
+    "title": "Spiral Matrix",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Matrix",
+      "Simulation"
+    ]
+  },
+  "jump-game": {
+    "title": "Jump Game",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Greedy"
+    ]
+  },
+  "length-of-last-word": {
+    "title": "Length of Last Word",
+    "difficulty": "Easy",
+    "tags": [
+      "String"
+    ]
+  },
+  "plus-one": {
+    "title": "Plus One",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Math"
+    ]
+  },
+  "add-binary": {
+    "title": "Add Binary",
+    "difficulty": "Medium",
+    "tags": [
+      "Math",
+      "String",
+      "Bit Manipulation",
+      "Simulation"
+    ]
+  },
+  "sqrtx": {
+    "title": "Sqrt(x)",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Binary Search",
+      "Newton's Method"
+    ]
+  },
+  "climbing-stairs": {
+    "title": "Climbing Stairs",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Dynamic Programming",
+      "Memoization"
+    ]
+  },
+  "search-a-2d-matrix": {
+    "title": "Search a 2D Matrix",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Matrix"
+    ]
+  },
+  "sort-colors": {
+    "title": "Sort Colors",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Sorting",
+      "Quicksort",
+      "Bubble Sort"
+    ]
+  },
+  "subsets": {
+    "title": "Subsets",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Backtracking",
+      "Bit Manipulation"
+    ]
+  },
+  "search-in-rotated-sorted-array-ii": {
+    "title": "Search in Rotated Sorted Array II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "subsets-ii": {
+    "title": "Subsets II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Backtracking",
+      "Bit Manipulation"
+    ]
+  },
+  "binary-tree-inorder-traversal": {
+    "title": "Binary Tree Inorder Traversal",
+    "difficulty": "Easy",
+    "tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ]
+  },
+  "same-tree": {
+    "title": "Same Tree",
+    "difficulty": "Easy",
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
+  "binary-tree-level-order-traversal": {
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "tags": [
+      "Tree",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
+  "maximum-depth-of-binary-tree": {
+    "title": "Maximum Depth of Binary Tree",
+    "difficulty": "Easy",
+    "tags": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
+  "pascals-triangle": {
+    "title": "Pascal's Triangle",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  "pascals-triangle-ii": {
+    "title": "Pascal's Triangle II",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  "best-time-to-buy-and-sell-stock": {
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  "valid-palindrome": {
+    "title": "Valid Palindrome",
+    "difficulty": "Easy",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ]
+  },
+  "longest-consecutive-sequence": {
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Union-Find"
+    ]
+  },
+  "single-number": {
+    "title": "Single Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Bit Manipulation"
+    ]
+  },
+  "linked-list-cycle": {
+    "title": "Linked List Cycle",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "Linked List",
+      "Two Pointers",
+      "Floyd's Cycle Finding Algorithm"
+    ]
+  },
+  "linked-list-cycle-ii": {
+    "title": "Linked List Cycle II",
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "Linked List",
+      "Two Pointers",
+      "Floyd's Cycle Finding Algorithm"
+    ]
+  },
+  "binary-tree-preorder-traversal": {
+    "title": "Binary Tree Preorder Traversal",
+    "difficulty": "Easy",
+    "tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ]
+  },
+  "binary-tree-postorder-traversal": {
+    "title": "Binary Tree Postorder Traversal",
+    "difficulty": "Easy",
+    "tags": [
+      "Stack",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ]
+  },
+  "reverse-words-in-a-string": {
+    "title": "Reverse Words in a String",
+    "difficulty": "Medium",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ]
+  },
+  "find-minimum-in-rotated-sorted-array": {
+    "title": "Find Minimum in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "min-stack": {
+    "title": "Min Stack",
+    "difficulty": "Medium",
+    "tags": [
+      "Stack",
+      "Design"
+    ]
+  },
+  "intersection-of-two-linked-lists": {
+    "title": "Intersection of Two Linked Lists",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  "find-peak-element": {
+    "title": "Find Peak Element",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "majority-element": {
+    "title": "Majority Element",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Divide and Conquer",
+      "Sorting",
+      "Counting",
+      "Boyer\u2013Moore Majority Vote Algorithm"
+    ]
+  },
+  "rotate-array": {
+    "title": "Rotate Array",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Math",
+      "Two Pointers"
+    ]
+  },
+  "number-of-1-bits": {
+    "title": "Number of 1 Bits",
+    "difficulty": "Easy",
+    "tags": [
+      "Divide and Conquer",
+      "Bit Manipulation"
+    ]
+  },
+  "happy-number": {
+    "title": "Happy Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "Math",
+      "Two Pointers",
+      "Floyd's Cycle Finding Algorithm"
+    ]
+  },
+  "isomorphic-strings": {
+    "title": "Isomorphic Strings",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  "reverse-linked-list": {
+    "title": "Reverse Linked List",
+    "difficulty": "Easy",
+    "tags": [
+      "Linked List",
+      "Recursion"
+    ]
+  },
+  "combination-sum-iii": {
+    "title": "Combination Sum III",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Backtracking"
+    ]
+  },
+  "contains-duplicate": {
+    "title": "Contains Duplicate",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
+  "implement-stack-using-queues": {
+    "title": "Implement Stack using Queues",
+    "difficulty": "Easy",
+    "tags": [
+      "Stack",
+      "Design",
+      "Queue"
+    ]
+  },
+  "majority-element-ii": {
+    "title": "Majority Element II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Sorting",
+      "Counting",
+      "Boyer\u2013Moore Majority Vote Algorithm"
+    ]
+  },
+  "power-of-two": {
+    "title": "Power of Two",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Bit Manipulation",
+      "Recursion"
+    ]
+  },
+  "delete-node-in-a-linked-list": {
+    "title": "Delete Node in a Linked List",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List"
+    ]
+  },
+  "product-of-array-except-self": {
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "search-a-2d-matrix-ii": {
+    "title": "Search a 2D Matrix II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Divide and Conquer",
+      "Matrix"
+    ]
+  },
+  "valid-anagram": {
+    "title": "Valid Anagram",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Sorting"
+    ]
+  },
+  "add-digits": {
+    "title": "Add Digits",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Simulation",
+      "Number Theory"
+    ]
+  },
+  "ugly-number": {
+    "title": "Ugly Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ]
+  },
+  "ugly-number-ii": {
+    "title": "Ugly Number II",
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "Math",
+      "Dynamic Programming",
+      "Heap (Priority Queue)"
+    ]
+  },
+  "missing-number": {
+    "title": "Missing Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Math",
+      "Binary Search",
+      "Bit Manipulation",
+      "Sorting"
+    ]
+  },
+  "first-bad-version": {
+    "title": "First Bad Version",
+    "difficulty": "Easy",
+    "tags": [
+      "Binary Search",
+      "Interactive"
+    ]
+  },
+  "move-zeroes": {
+    "title": "Move Zeroes",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers"
+    ]
+  },
+  "odd-even-linked-list": {
+    "title": "Odd Even Linked List",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List"
+    ]
+  },
+  "reverse-string": {
+    "title": "Reverse String",
+    "difficulty": "Easy",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ]
+  },
+  "intersection-of-two-arrays": {
+    "title": "Intersection of Two Arrays",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Two Pointers",
+      "Binary Search",
+      "Sorting"
+    ]
+  },
+  "guess-number-higher-or-lower": {
+    "title": "Guess Number Higher or Lower",
+    "difficulty": "Easy",
+    "tags": [
+      "Binary Search",
+      "Interactive"
+    ]
+  },
+  "first-unique-character-in-a-string": {
+    "title": "First Unique Character in a String",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Queue",
+      "Counting"
+    ]
+  },
+  "remove-k-digits": {
+    "title": "Remove K Digits",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Stack",
+      "Greedy",
+      "Monotonic Stack"
+    ]
+  },
+  "split-array-largest-sum": {
+    "title": "Split Array Largest Sum",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Dynamic Programming",
+      "Greedy",
+      "Prefix Sum"
+    ]
+  },
+  "third-maximum-number": {
+    "title": "Third Maximum Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Sorting"
+    ]
+  },
+  "string-compression": {
+    "title": "String Compression",
+    "difficulty": "Medium",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ]
+  },
+  "sort-characters-by-frequency": {
+    "title": "Sort Characters By Frequency",
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Bucket Sort",
+      "Counting"
+    ]
+  },
+  "assign-cookies": {
+    "title": "Assign Cookies",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Greedy",
+      "Sorting",
+      "Quicksort"
+    ]
+  },
+  "hamming-distance": {
+    "title": "Hamming Distance",
+    "difficulty": "Easy",
+    "tags": [
+      "Bit Manipulation"
+    ]
+  },
+  "max-consecutive-ones": {
+    "title": "Max Consecutive Ones",
+    "difficulty": "Easy",
+    "tags": [
+      "Array"
+    ]
+  },
+  "next-greater-element-i": {
+    "title": "Next Greater Element I",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Stack",
+      "Monotonic Stack"
+    ]
+  },
+  "next-greater-element-ii": {
+    "title": "Next Greater Element II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Stack",
+      "Monotonic Stack"
+    ]
+  },
+  "detect-capital": {
+    "title": "Detect Capital",
+    "difficulty": "Easy",
+    "tags": [
+      "String"
+    ]
+  },
+  "single-element-in-a-sorted-array": {
+    "title": "Single Element in a Sorted Array",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "subarray-sum-equals-k": {
+    "title": "Subarray Sum Equals K",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Prefix Sum"
+    ]
+  },
+  "managers-with-at-least-5-direct-reports": {
+    "title": "Managers with at Least 5 Direct Reports",
+    "difficulty": "Medium",
+    "tags": [
+      "Database"
+    ]
+  },
+  "distribute-candies": {
+    "title": "Distribute Candies",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  "employee-bonus": {
+    "title": "Employee Bonus",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "find-customer-referee": {
+    "title": "Find Customer Referee",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "big-countries": {
+    "title": "Big Countries",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "maximum-product-of-three-numbers": {
+    "title": "Maximum Product of Three Numbers",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Math",
+      "Sorting"
+    ]
+  },
+  "baseball-game": {
+    "title": "Baseball Game",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Stack",
+      "Simulation"
+    ]
+  },
+  "find-pivot-index": {
+    "title": "Find Pivot Index",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "asteroid-collision": {
+    "title": "Asteroid Collision",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Stack",
+      "Simulation"
+    ]
+  },
+  "binary-search": {
+    "title": "Binary Search",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "rotate-string": {
+    "title": "Rotate String",
+    "difficulty": "Easy",
+    "tags": [
+      "String",
+      "String Matching"
+    ]
+  },
+  "rectangle-overlap": {
+    "title": "Rectangle Overlap",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Geometry"
+    ]
+  },
+  "peak-index-in-a-mountain-array": {
+    "title": "Peak Index in a Mountain Array",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Ternary Search"
+    ]
+  },
+  "lemonade-change": {
+    "title": "Lemonade Change",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Greedy"
+    ]
+  },
+  "koko-eating-bananas": {
+    "title": "Koko Eating Bananas",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "middle-of-the-linked-list": {
+    "title": "Middle of the Linked List",
+    "difficulty": "Easy",
+    "tags": [
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  "stone-game": {
+    "title": "Stone Game",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Math",
+      "Dynamic Programming",
+      "Minimax",
+      "Game Theory",
+      "Zero-Sum Game"
+    ]
+  },
+  "fruit-into-baskets": {
+    "title": "Fruit Into Baskets",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Sliding Window"
+    ]
+  },
+  "minimum-add-to-make-parentheses-valid": {
+    "title": "Minimum Add to Make Parentheses Valid",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Stack",
+      "Greedy",
+      "Bracket Sequences"
+    ]
+  },
+  "vowel-spellchecker": {
+    "title": "Vowel Spellchecker",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String"
+    ]
+  },
+  "squares-of-a-sorted-array": {
+    "title": "Squares of a Sorted Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Sorting"
+    ]
+  },
+  "max-consecutive-ones-iii": {
+    "title": "Max Consecutive Ones III",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Sliding Window",
+      "Prefix Sum"
+    ]
+  },
+  "complement-of-base-10-integer": {
+    "title": "Complement of Base 10 Integer",
+    "difficulty": "Easy",
+    "tags": [
+      "Bit Manipulation"
+    ]
+  },
+  "capacity-to-ship-packages-within-d-days": {
+    "title": "Capacity To Ship Packages Within D Days",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "remove-outermost-parentheses": {
+    "title": "Remove Outermost Parentheses",
+    "difficulty": "Easy",
+    "tags": [
+      "String",
+      "Stack",
+      "Bracket Sequences"
+    ]
+  },
+  "last-stone-weight": {
+    "title": "Last Stone Weight",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Heap (Priority Queue)"
+    ]
+  },
+  "product-sales-analysis-i": {
+    "title": "Product Sales Analysis I",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "rank-transform-of-an-array": {
+    "title": "Rank Transform of an Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Sorting"
+    ]
+  },
+  "article-views-i": {
+    "title": "Article Views I",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "maximum-number-of-words-you-can-type": {
+    "title": "Maximum Number of Words You Can Type",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String"
+    ]
+  },
+  "maximum-number-of-balloons": {
+    "title": "Maximum Number of Balloons",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Counting"
+    ]
+  },
+  "unique-number-of-occurrences": {
+    "title": "Unique Number of Occurrences",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  "subtract-the-product-and-sum-of-digits-of-an-integer": {
+    "title": "Subtract the Product and Sum of Digits of an Integer",
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ]
+  },
+  "find-the-smallest-divisor-given-a-threshold": {
+    "title": "Find the Smallest Divisor Given a Threshold",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "angle-between-hands-of-a-clock": {
+    "title": "Angle Between Hands of a Clock",
+    "difficulty": "Medium",
+    "tags": [
+      "Math"
+    ]
+  },
+  "number-of-substrings-containing-all-three-characters": {
+    "title": "Number of Substrings Containing All Three Characters",
+    "difficulty": "Medium",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Sliding Window"
+    ]
+  },
+  "count-negative-numbers-in-a-sorted-matrix": {
+    "title": "Count Negative Numbers in a Sorted Matrix",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Matrix"
+    ]
+  },
+  "replace-employee-id-with-the-unique-identifier": {
+    "title": "Replace Employee ID With The Unique Identifier",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "maximum-points-you-can-obtain-from-cards": {
+    "title": "Maximum Points You Can Obtain from Cards",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Sliding Window",
+      "Prefix Sum"
+    ]
+  },
+  "maximum-product-of-two-elements-in-an-array": {
+    "title": "Maximum Product of Two Elements in an Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Sorting",
+      "Heap (Priority Queue)"
+    ]
+  },
+  "running-sum-of-1d-array": {
+    "title": "Running Sum of 1d Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "minimum-number-of-days-to-make-m-bouquets": {
+    "title": "Minimum Number of Days to Make m Bouquets",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "count-odd-numbers-in-an-interval-range": {
+    "title": "Count Odd Numbers in an Interval Range",
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ]
+  },
+  "number-of-good-pairs": {
+    "title": "Number of Good Pairs",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Math",
+      "Counting"
+    ]
+  },
+  "kth-missing-positive-number": {
+    "title": "Kth Missing Positive Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Binary Search"
+    ]
+  },
+  "customer-who-visited-but-did-not-make-any-transactions": {
+    "title": "Customer Who Visited but Did Not Make Any Transactions",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "maximum-nesting-depth-of-the-parentheses": {
+    "title": "Maximum Nesting Depth of the Parentheses",
+    "difficulty": "Easy",
+    "tags": [
+      "String",
+      "Stack",
+      "Bracket Sequences"
+    ]
+  },
+  "average-time-of-process-per-machine": {
+    "title": "Average Time of Process per Machine",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "invalid-tweets": {
+    "title": "Invalid Tweets",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "find-the-highest-altitude": {
+    "title": "Find the Highest Altitude",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "check-if-array-is-sorted-and-rotated": {
+    "title": "Check if Array Is Sorted and Rotated",
+    "difficulty": "Easy",
+    "tags": [
+      "Array"
+    ]
+  },
+  "recyclable-and-low-fat-products": {
+    "title": "Recyclable and Low Fat Products",
+    "difficulty": "Easy",
+    "tags": [
+      "Database"
+    ]
+  },
+  "replace-all-digits-with-characters": {
+    "title": "Replace All Digits with Characters",
+    "difficulty": "Easy",
+    "tags": [
+      "String"
+    ]
+  },
+  "maximum-ice-cream-bars": {
+    "title": "Maximum Ice Cream Bars",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Greedy",
+      "Sorting",
+      "Counting Sort"
+    ]
+  },
+  "sum-of-all-subset-xor-totals": {
+    "title": "Sum of All Subset XOR Totals",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Math",
+      "Backtracking",
+      "Bit Manipulation",
+      "Combinatorics",
+      "Enumeration"
+    ]
+  },
+  "largest-odd-number-in-string": {
+    "title": "Largest Odd Number in String",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "String",
+      "Greedy"
+    ]
+  },
+  "count-good-numbers": {
+    "title": "Count Good Numbers",
+    "difficulty": "Medium",
+    "tags": [
+      "Math",
+      "Recursion"
+    ]
+  },
+  "concatenation-of-array": {
+    "title": "Concatenation of Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Simulation"
+    ]
+  },
+  "number-of-strings-that-appear-as-substrings-in-word": {
+    "title": "Number of Strings That Appear as Substrings in Word",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "String"
+    ]
+  },
+  "find-target-indices-after-sorting-array": {
+    "title": "Find Target Indices After Sorting Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Sorting"
+    ]
+  },
+  "delete-the-middle-node-of-a-linked-list": {
+    "title": "Delete the Middle Node of a Linked List",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Two Pointers"
+    ]
+  },
+  "sum-of-subarray-ranges": {
+    "title": "Sum of Subarray Ranges",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Stack",
+      "Monotonic Stack"
+    ]
+  },
+  "maximum-twin-sum-of-a-linked-list": {
+    "title": "Maximum Twin Sum of a Linked List",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Two Pointers",
+      "Stack"
+    ]
+  },
+  "rearrange-array-elements-by-sign": {
+    "title": "Rearrange Array Elements by Sign",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Simulation"
+    ]
+  },
+  "divide-array-into-equal-pairs": {
+    "title": "Divide Array Into Equal Pairs",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Bit Manipulation",
+      "Counting"
+    ]
+  },
+  "minimum-bit-flips-to-convert-number": {
+    "title": "Minimum Bit Flips to Convert Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Bit Manipulation"
+    ]
+  },
+  "minimum-average-difference": {
+    "title": "Minimum Average Difference",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "largest-3-same-digit-number-in-string": {
+    "title": "Largest 3-Same-Digit Number in String",
+    "difficulty": "Easy",
+    "tags": [
+      "String"
+    ]
+  },
+  "removing-stars-from-a-string": {
+    "title": "Removing Stars From a String",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Stack",
+      "Simulation"
+    ]
+  },
+  "maximum-matching-of-players-with-trainers": {
+    "title": "Maximum Matching of Players With Trainers",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  "maximum-sum-of-an-hourglass": {
+    "title": "Maximum Sum of an Hourglass",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Matrix",
+      "Prefix Sum"
+    ]
+  },
+  "sum-multiples": {
+    "title": "Sum Multiples",
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ]
+  },
+  "subarrays-distinct-element-sum-of-squares-i": {
+    "title": "Subarrays Distinct Element Sum of Squares I",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Binary Indexed Tree",
+      "Segment Tree"
+    ]
+  },
+  "find-words-containing-character": {
+    "title": "Find Words Containing Character",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "String"
+    ]
+  },
+  "count-elements-with-maximum-frequency": {
+    "title": "Count Elements With Maximum Frequency",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "Counting"
+    ]
+  },
+  "minimum-number-of-pushes-to-type-word-i": {
+    "title": "Minimum Number of Pushes to Type Word I",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "String",
+      "Greedy"
+    ]
+  },
+  "generate-binary-strings-without-adjacent-zeros": {
+    "title": "Generate Binary Strings Without Adjacent Zeros",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Backtracking",
+      "Bit Manipulation"
+    ]
+  },
+  "maximum-product-of-two-digits": {
+    "title": "Maximum Product of Two Digits",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Sorting"
+    ]
+  },
+  "minimum-deletions-for-at-most-k-distinct-characters": {
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Greedy",
+      "Sorting",
+      "Counting"
+    ]
+  },
+  "find-most-frequent-vowel-and-consonant": {
+    "title": "Find Most Frequent Vowel and Consonant",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Counting"
+    ]
+  },
+  "check-divisibility-by-digit-sum-and-product": {
+    "title": "Check Divisibility by Digit Sum and Product",
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ]
+  },
+  "process-string-with-special-operations-i": {
+    "title": "Process String with Special Operations I",
+    "difficulty": "Medium",
+    "tags": [
+      "String",
+      "Simulation"
+    ]
+  },
+  "minimum-sensors-to-cover-grid": {
+    "title": "Minimum Sensors to Cover Grid",
+    "difficulty": "Medium",
+    "tags": [
+      "Math"
+    ]
+  },
+  "gcd-of-odd-and-even-sums": {
+    "title": "GCD of Odd and Even Sums",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Number Theory"
+    ]
+  },
+  "earliest-time-to-finish-one-task": {
+    "title": "Earliest Time to Finish One Task",
+    "difficulty": "Easy",
+    "tags": [
+      "Array"
+    ]
+  },
+  "maximum-alternating-sum-of-squares": {
+    "title": "Maximum Alternating Sum of Squares",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  "maximum-product-of-three-elements-after-one-replacement": {
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Math",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  "weighted-word-mapping": {
+    "title": "Weighted Word Mapping",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "String",
+      "Simulation"
+    ]
+  },
+  "count-commas-in-range": {
+    "title": "Count Commas in Range",
+    "difficulty": "Easy",
+    "tags": [
+      "Math"
+    ]
+  },
+  "count-commas-in-range-ii": {
+    "title": "Count Commas in Range II",
+    "difficulty": "Medium",
+    "tags": [
+      "Math"
+    ]
+  },
+  "construct-uniform-parity-array-i": {
+    "title": "Construct Uniform Parity Array I",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Math"
+    ]
+  },
+  "construct-uniform-parity-array-ii": {
+    "title": "Construct Uniform Parity Array II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Math"
+    ]
+  },
+  "smallest-stable-index-i": {
+    "title": "Smallest Stable Index I",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "smallest-stable-index-ii": {
+    "title": "Smallest Stable Index II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "sum-of-compatible-numbers-in-range-i": {
+    "title": "Sum of Compatible Numbers in Range I",
+    "difficulty": "Easy",
+    "tags": [
+      "Dynamic Programming",
+      "Bit Manipulation",
+      "Enumeration"
+    ]
+  },
+  "check-good-integer": {
+    "title": "Check Good Integer",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Simulation"
+    ]
+  },
+  "create-grid-with-exactly-one-path": {
+    "title": "Create Grid With Exactly One Path",
+    "difficulty": "Easy",
+    "tags": []
+  },
+  "unique-middle-element": {
+    "title": "Unique Middle Element",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Counting"
+    ]
+  },
+  "count-subarrays-with-loose-bounds": {
+    "title": "Count Subarrays With Loose Bounds",
+    "difficulty": "Medium",
+    "tags": []
+  },
+  "count-rotations-with-exactly-k-equal-adjacent-pairs": {
+    "title": "Count Rotations With Exactly K Equal Adjacent Pairs",
+    "difficulty": "Easy",
+    "tags": [
+      "String",
+      "Sliding Window",
+      "Enumeration"
+    ]
+  },
+  "count-good-cyclic-rotations": {
+    "title": "Count Good Cyclic Rotations",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Sliding Window",
+      "Prefix Sum"
+    ]
+  },
+  "count-values-with-equally-spaced-occurrences-ii": {
+    "title": "Count Values With Equally Spaced Occurrences II",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  "count-values-with-equally-spaced-occurrences-i": {
+    "title": "Count Values With Equally Spaced Occurrences I",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Hash Table"
+    ]
+  },
+  "number-of-intersecting-interval-pairs-i": {
+    "title": "Number of Intersecting Interval Pairs I",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Binary Search",
+      "Sorting",
+      "Enumeration"
+    ]
+  },
+  "difference-between-peaks-and-valleys": {
+    "title": "Difference Between Peaks and Valleys",
+    "difficulty": "Easy",
+    "tags": []
+  }
+}
