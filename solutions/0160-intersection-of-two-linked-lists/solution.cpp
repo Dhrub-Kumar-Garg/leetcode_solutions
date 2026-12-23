@@ -9,14 +9,23 @@
 class Solution {
 public:
     ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        ListNode* p1 = headA;
-        ListNode* p2 = headB;
+        ListNode* a = headA;
+        ListNode* b = headB;
 
-        while (p1 != p2) {
-            p1 = (p1 == NULL) ? headB : p1->next;
-            p2 = (p2 == NULL) ? headA : p2->next;
+        while(a!=b){
+            if(a==NULL){
+                a=headB;
+            }
+            else{
+                a=a->next;
+            }
+            if(b==NULL){
+                b=headA;
+            }
+            else{
+                b=b->next;
+            }
         }
-
-        return p1;
+        return a;
     }
 };
