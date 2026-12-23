@@ -1711,5 +1711,15 @@
     "title": "Difference Between Peaks and Valleys",
     "difficulty": "Easy",
     "tags": []
+  },
+  "palindrome-linked-list": {
+    "title": "Palindrome Linked List",
+    "difficulty": "Easy",
+    "tags": [
+      "Linked List",
+      "Two Pointers",
+      "Stack",
+      "Recursion"
+    ]
   }
 }

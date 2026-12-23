@@ -1,7 +1,7 @@
 # leetcode_solutions
 
 <!-- START -->
-**Total solved: 201**
+**Total solved: 202**
 
 <details>
 <summary><b>Array</b> (103)</summary>
@@ -257,6 +257,40 @@
 </details>
 
 <details>
+<summary><b>Two Pointers</b> (26)</summary>
+
+| Problem | Difficulty |
+|---|---|
+| [Container With Most Water](solutions/0011-container-with-most-water) | Medium |
+| [Remove Nth Node From End of List](solutions/0019-remove-nth-node-from-end-of-list) | Medium |
+| [Remove Duplicates from Sorted Array](solutions/0026-remove-duplicates-from-sorted-array) | Easy |
+| [Remove Element](solutions/0027-remove-element) | Easy |
+| [Next Permutation](solutions/0031-next-permutation) | Medium |
+| [Trapping Rain Water](solutions/0042-trapping-rain-water) | Hard |
+| [Sort Colors](solutions/0075-sort-colors) | Medium |
+| [Valid Palindrome](solutions/0125-valid-palindrome) | Easy |
+| [Linked List Cycle](solutions/0141-linked-list-cycle) | Easy |
+| [Linked List Cycle II](solutions/0142-linked-list-cycle-ii) | Medium |
+| [Reverse Words in a String](solutions/0151-reverse-words-in-a-string) | Medium |
+| [Intersection of Two Linked Lists](solutions/0160-intersection-of-two-linked-lists) | Easy |
+| [Rotate Array](solutions/0189-rotate-array) | Medium |
+| [Happy Number](solutions/0202-happy-number) | Easy |
+| [Palindrome Linked List](solutions/0234-palindrome-linked-list) | Easy |
+| [Move Zeroes](solutions/0283-move-zeroes) | Easy |
+| [Reverse String](solutions/0344-reverse-string) | Easy |
+| [Intersection of Two Arrays](solutions/0349-intersection-of-two-arrays) | Easy |
+| [String Compression](solutions/0443-string-compression) | Medium |
+| [Assign Cookies](solutions/0455-assign-cookies) | Easy |
+| [Middle of the Linked List](solutions/0908-middle-of-the-linked-list) | Easy |
+| [Squares of a Sorted Array](solutions/1019-squares-of-a-sorted-array) | Easy |
+| [Delete the Middle Node of a Linked List](solutions/2216-delete-the-middle-node-of-a-linked-list) | Medium |
+| [Maximum Twin Sum of a Linked List](solutions/2236-maximum-twin-sum-of-a-linked-list) | Medium |
+| [Rearrange Array Elements by Sign](solutions/2271-rearrange-array-elements-by-sign) | Medium |
+| [Maximum Matching of Players With Trainers](solutions/2497-maximum-matching-of-players-with-trainers) | Medium |
+
+</details>
+
+<details>
 <summary><b>Binary Search</b> (26)</summary>
 
 | Problem | Difficulty |
@@ -287,39 +321,6 @@
 | [Kth Missing Positive Number](solutions/1646-kth-missing-positive-number) | Easy |
 | [Find Target Indices After Sorting Array](solutions/2210-find-target-indices-after-sorting-array) | Easy |
 | [Number of Intersecting Interval Pairs I](solutions/4418-number-of-intersecting-interval-pairs-i) | Easy |
-
-</details>
-
-<details>
-<summary><b>Two Pointers</b> (25)</summary>
-
-| Problem | Difficulty |
-|---|---|
-| [Container With Most Water](solutions/0011-container-with-most-water) | Medium |
-| [Remove Nth Node From End of List](solutions/0019-remove-nth-node-from-end-of-list) | Medium |
-| [Remove Duplicates from Sorted Array](solutions/0026-remove-duplicates-from-sorted-array) | Easy |
-| [Remove Element](solutions/0027-remove-element) | Easy |
-| [Next Permutation](solutions/0031-next-permutation) | Medium |
-| [Trapping Rain Water](solutions/0042-trapping-rain-water) | Hard |
-| [Sort Colors](solutions/0075-sort-colors) | Medium |
-| [Valid Palindrome](solutions/0125-valid-palindrome) | Easy |
-| [Linked List Cycle](solutions/0141-linked-list-cycle) | Easy |
-| [Linked List Cycle II](solutions/0142-linked-list-cycle-ii) | Medium |
-| [Reverse Words in a String](solutions/0151-reverse-words-in-a-string) | Medium |
-| [Intersection of Two Linked Lists](solutions/0160-intersection-of-two-linked-lists) | Easy |
-| [Rotate Array](solutions/0189-rotate-array) | Medium |
-| [Happy Number](solutions/0202-happy-number) | Easy |
-| [Move Zeroes](solutions/0283-move-zeroes) | Easy |
-| [Reverse String](solutions/0344-reverse-string) | Easy |
-| [Intersection of Two Arrays](solutions/0349-intersection-of-two-arrays) | Easy |
-| [String Compression](solutions/0443-string-compression) | Medium |
-| [Assign Cookies](solutions/0455-assign-cookies) | Easy |
-| [Middle of the Linked List](solutions/0908-middle-of-the-linked-list) | Easy |
-| [Squares of a Sorted Array](solutions/1019-squares-of-a-sorted-array) | Easy |
-| [Delete the Middle Node of a Linked List](solutions/2216-delete-the-middle-node-of-a-linked-list) | Medium |
-| [Maximum Twin Sum of a Linked List](solutions/2236-maximum-twin-sum-of-a-linked-list) | Medium |
-| [Rearrange Array Elements by Sign](solutions/2271-rearrange-array-elements-by-sign) | Medium |
-| [Maximum Matching of Players With Trainers](solutions/2497-maximum-matching-of-players-with-trainers) | Medium |
 
 </details>
 
@@ -355,7 +356,7 @@
 </details>
 
 <details>
-<summary><b>Stack</b> (18)</summary>
+<summary><b>Stack</b> (19)</summary>
 
 | Problem | Difficulty |
 |---|---|
@@ -366,6 +367,7 @@
 | [Binary Tree Postorder Traversal](solutions/0145-binary-tree-postorder-traversal) | Easy |
 | [Min Stack](solutions/0155-min-stack) | Medium |
 | [Implement Stack using Queues](solutions/0225-implement-stack-using-queues) | Easy |
+| [Palindrome Linked List](solutions/0234-palindrome-linked-list) | Easy |
 | [Remove K Digits](solutions/0402-remove-k-digits) | Medium |
 | [Next Greater Element I](solutions/0496-next-greater-element-i) | Easy |
 | [Next Greater Element II](solutions/0503-next-greater-element-ii) | Medium |
@@ -446,6 +448,26 @@
 </details>
 
 <details>
+<summary><b>Linked List</b> (12)</summary>
+
+| Problem | Difficulty |
+|---|---|
+| [Add Two Numbers](solutions/0002-add-two-numbers) | Medium |
+| [Remove Nth Node From End of List](solutions/0019-remove-nth-node-from-end-of-list) | Medium |
+| [Linked List Cycle](solutions/0141-linked-list-cycle) | Easy |
+| [Linked List Cycle II](solutions/0142-linked-list-cycle-ii) | Medium |
+| [Intersection of Two Linked Lists](solutions/0160-intersection-of-two-linked-lists) | Easy |
+| [Reverse Linked List](solutions/0206-reverse-linked-list) | Easy |
+| [Palindrome Linked List](solutions/0234-palindrome-linked-list) | Easy |
+| [Delete Node in a Linked List](solutions/0237-delete-node-in-a-linked-list) | Medium |
+| [Odd Even Linked List](solutions/0328-odd-even-linked-list) | Medium |
+| [Middle of the Linked List](solutions/0908-middle-of-the-linked-list) | Easy |
+| [Delete the Middle Node of a Linked List](solutions/2216-delete-the-middle-node-of-a-linked-list) | Medium |
+| [Maximum Twin Sum of a Linked List](solutions/2236-maximum-twin-sum-of-a-linked-list) | Medium |
+
+</details>
+
+<details>
 <summary><b>Dynamic Programming</b> (12)</summary>
 
 | Problem | Difficulty |
@@ -462,25 +484,6 @@
 | [Split Array Largest Sum](solutions/0410-split-array-largest-sum) | Hard |
 | [Stone Game](solutions/0909-stone-game) | Medium |
 | [Sum of Compatible Numbers in Range I](solutions/4319-sum-of-compatible-numbers-in-range-i) | Easy |
-
-</details>
-
-<details>
-<summary><b>Linked List</b> (11)</summary>
-
-| Problem | Difficulty |
-|---|---|
-| [Add Two Numbers](solutions/0002-add-two-numbers) | Medium |
-| [Remove Nth Node From End of List](solutions/0019-remove-nth-node-from-end-of-list) | Medium |
-| [Linked List Cycle](solutions/0141-linked-list-cycle) | Easy |
-| [Linked List Cycle II](solutions/0142-linked-list-cycle-ii) | Medium |
-| [Intersection of Two Linked Lists](solutions/0160-intersection-of-two-linked-lists) | Easy |
-| [Reverse Linked List](solutions/0206-reverse-linked-list) | Easy |
-| [Delete Node in a Linked List](solutions/0237-delete-node-in-a-linked-list) | Medium |
-| [Odd Even Linked List](solutions/0328-odd-even-linked-list) | Medium |
-| [Middle of the Linked List](solutions/0908-middle-of-the-linked-list) | Easy |
-| [Delete the Middle Node of a Linked List](solutions/2216-delete-the-middle-node-of-a-linked-list) | Medium |
-| [Maximum Twin Sum of a Linked List](solutions/2236-maximum-twin-sum-of-a-linked-list) | Medium |
 
 </details>
 
@@ -574,6 +577,20 @@
 </details>
 
 <details>
+<summary><b>Recursion</b> (6)</summary>
+
+| Problem | Difficulty |
+|---|---|
+| [Add Two Numbers](solutions/0002-add-two-numbers) | Medium |
+| [Pow(x, n)](solutions/0050-powx-n) | Medium |
+| [Reverse Linked List](solutions/0206-reverse-linked-list) | Easy |
+| [Power of Two](solutions/0231-power-of-two) | Easy |
+| [Palindrome Linked List](solutions/0234-palindrome-linked-list) | Easy |
+| [Count Good Numbers](solutions/2050-count-good-numbers) | Medium |
+
+</details>
+
+<details>
 <summary><b>Matrix</b> (6)</summary>
 
 | Problem | Difficulty |
@@ -612,19 +629,6 @@
 | [Maximum Depth of Binary Tree](solutions/0104-maximum-depth-of-binary-tree) | Easy |
 | [Binary Tree Preorder Traversal](solutions/0144-binary-tree-preorder-traversal) | Easy |
 | [Binary Tree Postorder Traversal](solutions/0145-binary-tree-postorder-traversal) | Easy |
-
-</details>
-
-<details>
-<summary><b>Recursion</b> (5)</summary>
-
-| Problem | Difficulty |
-|---|---|
-| [Add Two Numbers](solutions/0002-add-two-numbers) | Medium |
-| [Pow(x, n)](solutions/0050-powx-n) | Medium |
-| [Reverse Linked List](solutions/0206-reverse-linked-list) | Easy |
-| [Power of Two](solutions/0231-power-of-two) | Easy |
-| [Count Good Numbers](solutions/2050-count-good-numbers) | Medium |
 
 </details>
 
